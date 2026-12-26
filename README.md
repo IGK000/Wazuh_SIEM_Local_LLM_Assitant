@@ -1,4 +1,4 @@
-**A self-hosted AI-powered SIEM assistant integrating Wazuh, Model Context Protocol (MCP), Open WebUI, and LM Studio.**
+# A self-hosted AI-powered SIEM assistant integrating Wazuh, Model Context Protocol (MCP), Open WebUI, and LM Studio.
 
 This project explores the integration of locally hosted AI models with a Wazuh SIEM environment using the Model Context Protocol (MCP).
 
