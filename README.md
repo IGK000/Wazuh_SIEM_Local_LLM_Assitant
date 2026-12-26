@@ -71,13 +71,13 @@ The following guides break down the individual components and explain how to rep
 
 | Guide                                          | Description                                                   |
 | ---------------------------------------------- | ------------------------------------------------------------- |
-| [Architecture](docs/architecture.md)           | System architecture and communication flow.                   |
-| [Prerequisites](docs/prerequisites.md)         | Required software, hardware, and configuration.               |
-| [MCP Server Setup](docs/mcp-setup.md)          | Deploying and configuring the Wazuh MCP server.               |
-| [Docker Networking](docs/docker-networking.md) | Container networking and Wazuh API/Indexer connectivity.      |
-| [Open WebUI Setup](docs/open-webui-setup.md)   | Connecting Open WebUI to the MCP server.                      |
-| [LM Studio Setup](docs/lm-studio-setup.md)     | Configuring local models and connecting the inference server. |
-| [Troubleshooting](docs/troubleshooting.md)     | Common problems, solutions, and lessons learned.              |
+| [Architecture](architecture.md)           | System architecture and communication flow.                   |
+| [Prerequisites](prerequisites.md)         | Required software, hardware, and configuration.               |
+| [MCP Server Setup](mcp-setup.md)          | Deploying and configuring the Wazuh MCP server.               |
+| [Docker Networking](docker-networking.md) | Container networking and Wazuh API/Indexer connectivity.      |
+| [Open WebUI Setup](open-webui-setup.md)   | Connecting Open WebUI to the MCP server.                      |
+| [LM Studio Setup](lm-studio-setup.md)     | Configuring local models and connecting the inference server. |
+| [Troubleshooting](troubleshooting.md)     | Common problems, solutions, and lessons learned.              |
 
 ---
 
