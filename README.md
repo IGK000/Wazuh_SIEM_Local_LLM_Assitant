@@ -1,2 +1,2 @@
 # Wazuh_SIEM_Local_LLM_Assitant
-In this project I implement a local LLM with LMStudio connecting it to an open source Wazuh MCP I found here on github via OpenWebUI to assist me in understand Wazuh alerts and issues in my homelab.
+A self-hosted AI-assisted Security Information and Event Management (SIEM) environment that integrates Wazuh with a Model Context Protocol (MCP) server, Open WebUI, and LM Studio. This project allows locally hosted AI models to interact with Wazuh security data, investigate alerts, and assist with security analysis without relying on cloud-based AI services.
