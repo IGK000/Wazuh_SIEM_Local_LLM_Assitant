@@ -1,6 +1,6 @@
 # A self-hosted AI-powered SIEM assistant integrating Wazuh, Model Context Protocol (MCP), Open WebUI, and LM Studio.
 
-This project explores the integration of locally hosted AI models with a Wazuh SIEM environment using the Model Context Protocol (MCP).
+This project explores the integration of locally hosted AI models with a Wazuh SIEM environment using the Model Context Protocol (MCP) maintained by [GenSec AI — Wazuh MCP Server](https://github.com/gensecaihq/Wazuh-MCP-Server).
 
 The goal is to allow users to interact with their security monitoring environment through a conversational AI interface, query security events, investigate alerts, and retrieve information from Wazuh using natural language.
 
