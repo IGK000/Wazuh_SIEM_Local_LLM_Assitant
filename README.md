@@ -47,7 +47,9 @@ The environment consists of four primary components:
 5. Retrieved information is returned to the AI assistant.
 6. The assistant presents the results in a conversational format.
 
-### Architecture Diagram
+### Architecture Diagram 
+![Wazuh AI SIEM Architecture](images/Wazuh_AI_SIEM_Architechture.png)
+
 
 
 
@@ -123,6 +125,11 @@ This project was built to explore the intersection of:
 - Docker networking and service integration.
 
 It also serves as a practical demonstration of integrating existing security infrastructure with emerging AI tooling.
+
+## Project Result
+![Wazuh AI SIEM Architecture](images/OpenWebUI(Wazuh_AI_Zoomed_In).png)
+This image shows the end result of a successful Wazuh MCP server setup using Docker, a local LLM in LM Studio, and OpenWebUI as an intermediary that connects it all together helping me identify the sources of alerts in my small homelab.
+
 
 ---
 
